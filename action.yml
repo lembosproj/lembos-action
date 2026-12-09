@@ -82,7 +82,7 @@ runs:
     - id: program
       shell: bash
       env:
-        LEMBOS_CI_VERSION: v1.0.0
+        LEMBOS_CI_VERSION: v1.0.1
         LEMBOS_REGISTRY_TOKEN: ${{ inputs.registry-token }}
       run: '"$GITHUB_ACTION_PATH/fetch-ci.sh" >> "$GITHUB_OUTPUT"'
 
